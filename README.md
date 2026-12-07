@@ -22,3 +22,9 @@ Build an end-to-end finance analytics project:
 
 ## Status
 Work in progress.
+## Dataset
+Personal Finance Data by Ramya Pintchy (Kaggle), licensed under MIT.
+Source: https://www.kaggle.com/datasets/ramyapintchy/personal-finance-data
+
+The dataset is synthetic. I cleaned it by fixing the Amount column
+(text to numeric) and checking the Date format.
